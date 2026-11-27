@@ -7931,10 +7931,12 @@ window.SITE_DATA = {
    "division": "3ra",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
+   "golesLocal": 0,
+   "golesVisitante": 1,
    "goleadoresLocal": [],
-   "goleadoresVisitante": [],
+   "goleadoresVisitante": [
+    "Valentino Oyola"
+   ],
    "leg": "ida",
    "local": "Atlanta",
    "visitante": "Defensores",
@@ -7963,10 +7965,14 @@ window.SITE_DATA = {
    "division": "4ta",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
-   "goleadoresLocal": [],
-   "goleadoresVisitante": [],
+   "golesLocal": 1,
+   "golesVisitante": 1,
+   "goleadoresLocal": [
+    "Álvaro Lucero"
+   ],
+   "goleadoresVisitante": [
+    "Juan Romero"
+   ],
    "leg": "ida",
    "local": "Comercio",
    "visitante": "San Martín de S.P",
@@ -7995,9 +8001,11 @@ window.SITE_DATA = {
    "division": "5ta",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
-   "goleadoresLocal": [],
+   "golesLocal": 1,
+   "golesVisitante": 0,
+   "goleadoresLocal": [
+    "Tomás Oviedo"
+   ],
    "goleadoresVisitante": [],
    "leg": "ida",
    "local": "Comercio",
@@ -8027,10 +8035,12 @@ window.SITE_DATA = {
    "division": "6ta",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
+   "golesLocal": 0,
+   "golesVisitante": 1,
    "goleadoresLocal": [],
-   "goleadoresVisitante": [],
+   "goleadoresVisitante": [
+    "Aaron Gómez"
+   ],
    "leg": "ida",
    "local": "Comercio",
    "visitante": "San Martín de S.P",
@@ -8059,10 +8069,12 @@ window.SITE_DATA = {
    "division": "Primera",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
+   "golesLocal": 0,
+   "golesVisitante": 1,
    "goleadoresLocal": [],
-   "goleadoresVisitante": [],
+   "goleadoresVisitante": [
+    "Cristian Villarreal"
+   ],
    "leg": "ida",
    "local": "Atlanta",
    "visitante": "San Martín de S.P",
@@ -8091,8 +8103,8 @@ window.SITE_DATA = {
    "division": "3ra",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
+   "golesLocal": 0,
+   "golesVisitante": 0,
    "goleadoresLocal": [],
    "goleadoresVisitante": [],
    "leg": "ida",
@@ -8123,10 +8135,15 @@ window.SITE_DATA = {
    "division": "4ta",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
-   "goleadoresLocal": [],
-   "goleadoresVisitante": [],
+   "golesLocal": 1,
+   "golesVisitante": 2,
+   "goleadoresLocal": [
+    "Lisandro Giménez"
+   ],
+   "goleadoresVisitante": [
+    "Axel Farías",
+    "Tadeo Leal"
+   ],
    "leg": "ida",
    "local": "Independiente",
    "visitante": "San José",
@@ -8155,8 +8172,8 @@ window.SITE_DATA = {
    "division": "5ta",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
+   "golesLocal": 0,
+   "golesVisitante": 0,
    "goleadoresLocal": [],
    "goleadoresVisitante": [],
    "leg": "ida",
@@ -8187,8 +8204,8 @@ window.SITE_DATA = {
    "division": "6ta",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
+   "golesLocal": 0,
+   "golesVisitante": 0,
    "goleadoresLocal": [],
    "goleadoresVisitante": [],
    "leg": "ida",
@@ -8219,10 +8236,14 @@ window.SITE_DATA = {
    "division": "Primera",
    "fase": "playoff",
    "serie": "FINAL",
-   "golesLocal": null,
-   "golesVisitante": null,
-   "goleadoresLocal": [],
-   "goleadoresVisitante": [],
+   "golesLocal": 1,
+   "golesVisitante": 1,
+   "goleadoresLocal": [
+    "Flavio Gómez"
+   ],
+   "goleadoresVisitante": [
+    "Gabriel Mercado"
+   ],
    "leg": "ida",
    "local": "Sargento Cabral",
    "visitante": "Huracán",
