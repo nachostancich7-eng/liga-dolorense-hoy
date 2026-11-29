@@ -1209,6 +1209,28 @@ function semiLeg(m, etiqueta, global) {
 }
 
 /* Las semifinales y la final se dibujan igual: cambia la fase y el titulo. */
+/* Foto del plantel campeón. El archivo se llama siempre igual según la
+   categoría y la división, así que no hace falta tocar data.js: basta con
+   subir la imagen a campeones/ con ese nombre. Si todavía no está, el
+   bloque se borra solo y la tarjeta queda como antes. */
+function nombreFotoCampeon(cat, division) {
+  return `campeones/campeon-${cat}-${division}.webp`.toLowerCase();
+}
+
+function fotoCampeon(cat, division, legs) {
+  if (!jugado(legs.ida) || !jugado(legs.vuelta)) return null;
+  const caja = el('div', { class: 'campeon-foto' });
+  const img = el('img', {
+    src: nombreFotoCampeon(cat, division),
+    alt: 'Plantel campeón',
+    loading: 'lazy',
+    decoding: 'async',
+  });
+  img.addEventListener('error', () => caja.remove());
+  caja.appendChild(img);
+  return caja;
+}
+
 function renderPlayoffView(division, fase) {
   const root = document.getElementById('view-root');
   root.innerHTML = '';
@@ -1252,6 +1274,10 @@ function renderPlayoffView(division, fase) {
       ]);
       caja.appendChild(semiLeg(legs.ida, 'Ida'));
       caja.appendChild(semiLeg(legs.vuelta, 'Vta', textoGlobal(legs.ida, legs.vuelta)));
+      if (fase === 'FINAL') {
+        const foto = fotoCampeon(cat, division, legs);
+        if (foto) caja.appendChild(foto);
+      }
       inner.push(caja);
     });
     root.appendChild(el('div', { class: `cat-block cat-block-${cat}` }, inner));
