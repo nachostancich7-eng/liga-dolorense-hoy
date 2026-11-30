@@ -272,7 +272,7 @@ function renderFixtureCard() {
 function renderCampeonesCard() {
   const root = document.getElementById('campeones-card');
   root.innerHTML = '';
-  root.appendChild(el('h3', { text: 'Campeones · 1933 - Ap. 2026' }));
+  root.appendChild(el('h3', { text: 'Campeones · 1933 - Cl. 2026' }));
   const list = DATA.campeones || [];
   const maxTitulos = Math.max(...list.map(p => p.titulos));
 
